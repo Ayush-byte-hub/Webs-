@@ -9,8 +9,8 @@
    in your Appwrite console (see README.md for exact steps). */
 const APPWRITE_ENDPOINT   = 'https://fra.cloud.appwrite.io/v1';
 const APPWRITE_PROJECT_ID = 'health-guide';
-const DATABASE_ID         = 'REPLACE_WITH_YOUR_DATABASE_ID';
-const COLLECTION_ID       = 'REPLACE_WITH_YOUR_COLLECTION_ID';
+const DATABASE_ID         = '6a4686e10005fa4c5c92';
+const COLLECTION_ID       = 'blog_posts';
 
 const { Client, Databases, Account, ID, Query } = Appwrite;
 

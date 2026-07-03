@@ -539,7 +539,7 @@ select{ appearance: none; }
 .admin-post-actions .btn{ padding: 0.4rem 0.9rem; font-size: 0.8rem; }
 
 .status-msg{
-  font-size: 0.85rem;
+  font-size: 0.90rem;
   padding: 0.7rem 1rem;
   border-radius: 10px;
   margin-top: 1rem;
@@ -570,4 +570,89 @@ footer{
 @media (max-width: 640px){
   .site-header{ padding: 1.1rem 5vw; }
   .hero{ padding: 1.8rem 5vw 0.5rem; }
+}
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;           /* Reduced from 15px */
+    margin-top: 1px;    /* Reduced from 15px */
+    margin-bottom: 0.5px;  /* Reduced from 15px */
+    align-items: center;
+    z-index: 10;
+    position: relative;
+}
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.primary-btn {
+    background: linear-gradient(90deg, #7b2cbf, #4cc9f0);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: white;
+    padding: 20px 50px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 100px;
+    cursor: pointer;
+}
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0.5rem 6vw 5rem;
+  /* Reduced the top padding from 2rem to 0.5rem */
+}.section-label {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin: 0.5rem 0 1.4rem;
+  /* Reduced the top margin from 3rem to 0.5rem */
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}/* Update both buttons to have larger padding and font size */
+.primary-btn, .secondary-btn {
+    padding: 20px 50px; /* Increase these numbers to make buttons wider/taller */
+    font-size: 1rem;   /* Increase this to make the text inside larger */
+}
+/* Larger than medium size buttons */
+.primary-btn,
+.secondary-btn {
+  padding: 18px 45px;
+  font-size: 1.15rem;
+}.scroll-indicator {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.chevron {
+    width: 15px;
+    height: 15px;
+    border-right: 2px solid var(--cyan);
+    border-bottom: 2px solid var(--cyan);
+    transform: rotate(45deg);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0) rotate(45deg); }
+    40% { transform: translateY(-10px) rotate(45deg); }
+    60% { transform: translateY(-5px) rotate(45deg); }
 }
